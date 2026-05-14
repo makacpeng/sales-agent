@@ -1,0 +1,53 @@
+{
+  "properties": [
+    {
+      "name": "spring.langchain4j.open-ai.chat-model.base-url",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.chat-model.base-url."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.chat-model.api-key",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.chat-model.api-key."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.chat-model.model-name",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.chat-model.model-name."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.chat-model.temperature",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.chat-model.temperature."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.chat-model.max-tokens",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.chat-model.max-tokens."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.streaming-chat-model.base-url",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.streaming-chat-model.base-url."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.streaming-chat-model.api-key",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.streaming-chat-model.api-key."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.streaming-chat-model.model-name",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.streaming-chat-model.model-name."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.streaming-chat-model.temperature",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.streaming-chat-model.temperature."
+    },
+    {
+      "name": "spring.langchain4j.open-ai.streaming-chat-model.max-tokens",
+      "type": "java.lang.String",
+      "description": "Description for spring.langchain4j.open-ai.streaming-chat-model.max-tokens."
+    }
+  ] }
