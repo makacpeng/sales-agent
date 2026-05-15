@@ -1,7 +1,7 @@
 {
-  "name": "jc-sales-agent-front",
+  "name": "beiyia-sales-agent-front",
   "version": "1.0.0",
-  "description": "JiChi AI 销售数据分析 Agent 前端",
+  "description": "AI 销售数据分析 Agent 前端",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
