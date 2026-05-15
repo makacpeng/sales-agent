@@ -2,10 +2,6 @@ package com.beiyia.salesAgent.agent;
 
 import dev.langchain4j.service.*;
 
-/**
- * SalesAgent 接口由 SalesAgentConfig 用 AiServices.builder() 手动创建 Bean，
- * 不依赖 @AiService 自动装配，兼容 LangChain4j 1.x 推荐用法。
- */
 public interface SalesAgent {
 
     @SystemMessage("""

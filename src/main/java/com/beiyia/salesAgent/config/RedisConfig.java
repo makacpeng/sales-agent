@@ -23,16 +23,10 @@ import java.util.Map;
 @EnableCaching
 public class RedisConfig {
 
-    /**
-     * 创建带类型信息的 ObjectMapper。
-     * activateDefaultTyping 让 Jackson 在序列化时写入 @class 字段，
-     * 反序列化时才能还原成正确的 Java 类型（而不是 LinkedHashMap）。
-     */
+
     private ObjectMapper redisObjectMapper() {
         ObjectMapper mapper = new ObjectMapper();
         mapper.registerModule(new JavaTimeModule());
-        // WRAPPER_ARRAY 将类型信息包在数组里：["com.example.Dto", {...}]
-        // 比 AS_PROPERTY 对 List/集合类型更兼容
         mapper.activateDefaultTyping(
                 LaissezFaireSubTypeValidator.instance,
                 ObjectMapper.DefaultTyping.NON_FINAL,
